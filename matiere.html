@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Choix de la matière</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+</head>
+<body>
+<div class="container">
+    <h1 id="titreAnnee"></h1>
+    <p>Choisis une matière</p>
+    <select id="matiere">
+        <option value="">-- Sélectionner --</option>
+        <option value="maths">Mathématiques</option>
+        <option value="francais">Français</option>
+        <option value="anglais">Anglais</option>
+        <option value="lv2">Langue Vivante 2</option>
+        <option value="histoire">Histoire-Géographie / EMC</option>
+        <option value="physique">Physique-Chimie</option>
+        <option value="svt">SVT</option>
+        <option value="technologie">Technologie</option>
+    </select>
+    <button id="validerMatiere">Continuer</button>
+    <button onclick="retourAnnee()">Retour</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
